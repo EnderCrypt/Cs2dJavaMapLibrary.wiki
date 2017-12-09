@@ -12,7 +12,7 @@ to add new entities, simply create the entity and configure it, then add it to t
 
 a list of all entities can be seen here [Cs2d Entity List](http://www.cs2d.com/entities.php?cat=all)
 
-to get a list of all entities you can use `getEntities()` however, getting all entities like this has some disadvantages, the type returned will be a List<Cs2dEntity>, each entity would have to be casted into the correct type
+to get a list of all entities on the map you can use `getEntities()` however, getting all entities like this has some disadvantages, the type returned will be a List<Cs2dEntity>, each entity would have to be casted into the correct type
 
 `Cs2dEntity entity = ...`
 `Env_Building building = (Env_Building) entity;`
