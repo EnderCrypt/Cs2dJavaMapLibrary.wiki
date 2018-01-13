@@ -10,7 +10,7 @@ Features:
 * Adding entities
 * Changing metadata like
   * Map author
-  * Pap daylight time
+  * Daylight time
 * Changing tileset
   * Count
   * Tileset file
